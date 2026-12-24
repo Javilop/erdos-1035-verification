@@ -1,0 +1,26 @@
+{
+  "number": 1035,
+  "repo": "Ghuffy1/erdos-1035",
+  "commit": "a02763479f438d594f013702d746c251490cf29b",
+  "lean_commit": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "controls": 10,
+  "reports": [
+    "Erdos1035.erdos_1035",
+    "Erdos1035.erdos_1035_manuscript",
+    "Audit1035.spanning",
+    "Review1035.one_change",
+    "Review1035.expenses_size",
+    "Review1035.expenses_cover",
+    "Review1035.used_size",
+    "Review1035.residual_degree",
+    "Review1035.successive_hosts",
+    "Review1035.single_host",
+    "Review1035.catalogue"
+  ],
+  "fc_commit": "5f2098d5aa4410777edbbc2d49b5b8671eec7835",
+  "catalogue": {
+    "FormalConjectures/ErdosProblems/1035.lean": "058b5eee92a6173527492b6382714283b2e51668cc8864aa138d1393da821139",
+    "FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Hypercube.lean": "5d9792ae1719fc470c9d6fe8d3994f848078baf4e6a96945f321564a734e8177"
+  }
+}
